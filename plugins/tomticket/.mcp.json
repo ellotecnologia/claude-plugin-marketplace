@@ -2,7 +2,7 @@
   "mcpServers": {
     "tomticket": {
       "type": "http",
-      "url": "http://angela.ellotecnologia.com:8082/mcp",
+      "url": "https://tomticket.mcp.ellotecnologia.com/mcp",
       "headers": {
         "X-TomTicket-Conta": "${user_config.conta}",
         "X-TomTicket-Email": "${user_config.email}",
