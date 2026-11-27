@@ -1,0 +1,19 @@
+{
+  "name": "tomticket",
+  "description": "MCP do TomTicket (chamados) da Ello",
+  "version": "1.0.0",
+  "userConfig": {
+    "conta": {
+      "description": "Conta TomTicket (ex: ellotecnologia)",
+      "sensitive": false
+    },
+    "email": {
+      "description": "Seu e-mail no TomTicket",
+      "sensitive": false
+    },
+    "senha": {
+      "description": "Sua senha no TomTicket",
+      "sensitive": true
+    }
+  }
+}

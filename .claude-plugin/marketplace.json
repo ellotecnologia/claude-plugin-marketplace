@@ -18,6 +18,11 @@
       "name": "video-transcript",
       "source": "./plugins/video-transcript",
       "description": "Transcribes videos"
+    },
+    {
+      "name": "tomticket",
+      "source": "./plugins/tomticket",
+      "description": "MCP do TomTicket (chamados)"
     }
   ]
 }
