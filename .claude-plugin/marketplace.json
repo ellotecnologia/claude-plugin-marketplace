@@ -23,6 +23,16 @@
       "name": "tomticket",
       "source": "./plugins/tomticket",
       "description": "MCP do TomTicket (chamados)"
+    },
+    {
+      "name": "firebird",
+      "source": "./plugins/firebird",
+      "description": "Firebird"
+    },
+    {
+      "name": "tecnico",
+      "source": "./plugins/tecnico",
+      "description": "Conhecimento Técnico"
     }
   ]
 }
