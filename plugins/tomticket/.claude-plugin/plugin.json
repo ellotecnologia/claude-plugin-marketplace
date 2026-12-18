@@ -4,14 +4,20 @@
   "version": "1.0.0",
   "userConfig": {
     "conta": {
+      "type": "string",
+      "title": "Conta TomTicket",
       "description": "Conta TomTicket (ex: ellotecnologia)",
       "sensitive": false
     },
     "email": {
+      "type": "string",
+      "title": "E-mail",
       "description": "Seu e-mail no TomTicket",
       "sensitive": false
     },
     "senha": {
+      "type": "string",
+      "title": "Senha",
       "description": "Sua senha no TomTicket",
       "sensitive": true
     }
